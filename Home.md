@@ -8,23 +8,26 @@ Instead of building a custom Dockerfile for Zeppelin the official [Apache Contai
 docker pull apache/zeppelin:0.8.1
 ```
 
+The container is run with the following external volumes:
+- __logs__ - The Zeppelin logs to make it easier to view from the working machine.
+- __notebooks__ - Having this in an external volume simplifies source control from the project and backing up work.
+- __data__ - The external data to work on in notebooks.
 
-docker run -p 8080:8080 --rm --name zeppelin apache/zeppelin:0.8.1
-
-If you want to specify logs and notebook dir,
-
+```
 docker run -p 8080:8080 --rm \
--v $PWD/logs:/logs \
--v $PWD/notebook:/notebook \
+-v $PWD/code/nyc-job-exploration/zeppelin/logs:/logs \
+-v $PWD/code/nyc-job-exploration/zeppelin/notebook:/notebook \
+-v $PWD/code/nyc-job-exploration/data:/data \
 -e ZEPPELIN_LOG_DIR='/logs' \
 -e ZEPPELIN_NOTEBOOK_DIR='/notebook' \
---name zeppelin apache/zeppelin:<release-version> # e.g '0.7.1'
+--name zeppelin apache/zeppelin:0.8.1
+```
 
-docker run -p 8080:8080 — rm -v $PWD/logs:/logs -v $PWD/notebook:/notebook -e ZEPPELIN_LOG_DIR=’/logs’ -e ZEPPELIN_NOTEBOOK_DIR=’/notebook’ — name zeppelin apache/zeppelin:0.7.2
+If you are running docker from a Virtual Machine it is also necessary to configure port forwarding so that Zeppelin can be opened as if it was running on the local machine.
 
+[[images/port-forward.png]]
 
- -- remember port forwarding in virtuabox if quickstart terminal is used - put image
-Simple test:
+Once the container is running Zeppelin can be opened from http://localhost:8080/ and the following code executer to make sure everything is up and running:
 ```
 val nums = Array(1,2,3,5,6)
 val rdd = sc.parallelize(nums)
