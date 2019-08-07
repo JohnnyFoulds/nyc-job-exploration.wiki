@@ -42,6 +42,13 @@ df.show()
 Zepel is an online "Data science notbook hub" that can be used to share Zeppelin notbooks online:
 https://www.zepl.com
 
+## Linking JavaScript files from GitHub
+[Statically](https://statically.io) can be used to link to files in a GitHub repository, the following example shows the equivalent generated URL:
+```
+https://github.com/JohnnyFoulds/nyc-job-exploration/blob/master/zeppelin/notebook/word-cloud/d3.layout.cloud.js
+https://cdn.statically.io/gh/JohnnyFoulds/nyc-job-exploration/700bbf40/zeppelin/notebook/word-cloud/d3.layout.cloud.js
+```
+
 ## Video References
 - Data Science Lifecycle with Zeppelin and Spark - https://www.youtube.com/watch?v=J6Ei1RMG5Xo
 - From Idea to Product: Customer Profiling in Apache Zeppelin with PySpark - https://www.youtube.com/watch?v=K2ZMU2VV9OM
@@ -50,3 +57,6 @@ https://www.zepl.com
 ## Web References
 - Learning Spark SQL with Zeppelin - https://hortonworks.com/tutorial/learning-spark-sql-with-zeppelin/
 - My Tutorial/Spark SQL Tutorial (Scala) - https://www.zepl.com/viewer/notebooks/bm90ZTovL3pqZmZkdS8wYmE5NGIzZGVhNjQ0ZjlkOWJkODE5MmY4OTQ4MDUwOC9ub3RlLmpzb24
+- NYC Dataset Kaggle Kernel - https://www.kaggle.com/natevegh/job-postings-in-new-york-eda-nltk
+- Leemoonsoo/zeppelin-wordcloud - https://github.com/Leemoonsoo/zeppelin-wordcloud/tree/master/src/main/resources/wordcloud
+- Animated d3 word cloud - http://bl.ocks.org/joews/9697914
