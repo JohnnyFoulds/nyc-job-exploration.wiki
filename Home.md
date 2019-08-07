@@ -15,7 +15,7 @@ The container is run with the following external volumes:
 
 ```
 docker run -p 8080:8080 --rm \
--v $PWD/code/nyc-job-exploration/zeppelin/logs:/logs \
+-v $PWD/logs:/logs \
 -v $PWD/code/nyc-job-exploration/zeppelin/notebook:/notebook \
 -v $PWD/code/nyc-job-exploration/data:/data \
 -e ZEPPELIN_LOG_DIR='/logs' \
