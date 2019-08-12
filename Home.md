@@ -51,7 +51,10 @@ https://cdn.statically.io/gh/JohnnyFoulds/nyc-job-exploration/700bbf40/zeppelin/
 ## Databricks
 Databricks Community Edition provides you with access to a free micro-cluster as well as a cluster manager and a notebook environment - ideal for developers, data scientists, data engineers and other IT professionals to get started with Spark.
 
-https://databricks.com/signup/signup-community
+- https://community.cloud.databricks.com/
+- https://databricks.com/signup/signup-community
+
+[Databricks Connect](https://docs.databricks.com/user-guide/dev-tools/db-connect.html) allows you to connect your favorite IDE (IntelliJ, Eclipse, PyCharm, RStudio, Visual Studio), notebook server (Zeppelin, Jupyter), and other custom applications to Databricks clusters and run Spark code.
 
 ## Video References
 - Data Science Lifecycle with Zeppelin and Spark - https://www.youtube.com/watch?v=J6Ei1RMG5Xo
@@ -65,3 +68,4 @@ https://databricks.com/signup/signup-community
 - Leemoonsoo/zeppelin-wordcloud - https://github.com/Leemoonsoo/zeppelin-wordcloud/tree/master/src/main/resources/wordcloud
 - Animated d3 word cloud - http://bl.ocks.org/joews/9697914
 - Using Visualization Packages in Zeppelin (Helium) - https://mapr.com/docs/60/Zeppelin/ZeppelinVisualization.html
+- Databricks Connect: Bringing the capabilities of hosted Apache Spark to applications and microservices - https://databricks.com/blog/2019/06/14/databricks-connect-bringing-the-capabilities-of-hosted-apache-spark-to-applications-and-microservices.html
